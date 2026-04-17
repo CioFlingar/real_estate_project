@@ -1,0 +1,13 @@
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+.gallery-img {
+  height: 250px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
